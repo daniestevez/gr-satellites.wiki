@@ -18,9 +18,13 @@ After installing the things above you should be able to start GNU Radio Companio
 `$git clone https://github.com/daniestevez/libfec.git` --> needed for gr-satellites
 
 `$cd libfec`
+
 `$./configure`
+
 `$make`
-`$sudo make install (last two steps can be done with checkinstall)`
+
+`$sudo make install`
+
 `$cd ..`
 
 `$sudo apt-get install python-pip` --> needed to install gr-satellites dependencies
@@ -31,13 +35,21 @@ After installing the things above you should be able to start GNU Radio Companio
 `$apt-get install cmake` --> if not installed already
 
 `$cd gr-satellites`
+
 `$mkdir build`
+
 `$cd build`
+
 `$cmake ..`
+
 `$make`
+
 `$sudo make install`
+
 `$sudo ldconfig`
+
 `$cd ..`
+
 `$./compile_hierarchical.sh` --> blocks needed for certain gr-satellites flow graphs. Don't forget this step and be patient because it will take a while to complete.
 
 Now you can start GNU Radio Companion and open a flow graph from the source directory of gr-satellites/apps folder. Compile and execute it.
