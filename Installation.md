@@ -13,7 +13,7 @@ Install through pip:
 
 Install from source with `./configure; make; make install`:
 
-* [https://github.com/quiet/libfec/ libfec]
+* [libfec](https://github.com/quiet/libfec/)
 
 Install from source with `mkdir build; cd build; cmake ..; make; make install`:
 
