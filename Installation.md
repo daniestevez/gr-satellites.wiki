@@ -34,6 +34,7 @@ After installing the things above you should be able to start GNU Radio Companio
 `$sudo apt-get install git` --> will install git for cloning git repositories
 
 `$mkdir src`
+
 `$cd src`
 
 `$git clone https://github.com/daniestevez/gr-satellites.git` --> the good stuff
@@ -51,11 +52,13 @@ After installing the things above you should be able to start GNU Radio Companio
 `$cd ..`
 
 `$sudo apt-get install python-pip` --> needed to install gr-satellites dependencies
-`$pip2 install construct` --> installs this gr-satellites dependency
-`$pip2 install requests` --> make sure it has the trailing 's'
+
+`$pip install construct` --> installs this gr-satellites dependency
+
+`$pip install requests` --> make sure it has the trailing 's'
 
 `$sudo apt-get install swig` --> installs this gr-satellites dependency
-`$apt-get install cmake` --> if not installed already
+`$sudo apt-get install cmake` --> if not installed already
 
 `$cd gr-satellites`
 
@@ -77,4 +80,30 @@ After installing the things above you should be able to start GNU Radio Companio
 
 Now you can start GNU Radio Companion and open a flow graph from the source directory of gr-satellites/apps folder. Compile and execute it.
 
-If it works start GQRX, activate the UDP audio stream and start decoding telemetry.
+After you execute a gr-satellites flow graph there should be a terminal window popping up. If there isn't then do either one of the following two options.
+
+To change system wide:
+
+`$cd /etc/gnuradio/conf.d`
+
+`$sudo nano grc.conf` --> this will open the file with the nano editor
+
+Append the line that says "xterm_executable =" with "/usr/bin/xterm"
+
+To save and exit use: Ctrl-X, then Y, then Enter.
+
+
+To change for the current user only:
+
+`$cd .gnuradio`
+
+`$nano config.conf` --> this will create the file and open it
+
+In the newly created file make the following entry...
+
+[grc]
+xterm_executable = /usr/bin/xterm
+
+To save and exit: Ctrl-X, then Y, then Enter.
+
+Final step: start GQRX, activate the UDP audio stream and start decoding telemetry.
