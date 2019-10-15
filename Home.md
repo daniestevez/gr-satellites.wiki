@@ -2,4 +2,5 @@ Welcome to the gr-satellites wiki. Please feel free to add any information about
 
 Index:
 
-* [[Installation]]
+* [[Installation (GNU Radio 3.7)]]
+* [[Installatino (GNU Radio 3.8)]]
