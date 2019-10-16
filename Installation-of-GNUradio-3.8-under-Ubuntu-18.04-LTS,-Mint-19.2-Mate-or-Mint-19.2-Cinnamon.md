@@ -48,7 +48,8 @@ Python 3.6.8
 
 `pip3 --version`
 
-    pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+
 now install a few more tools
 
 * `pip3 install --upgrade setuptools`
