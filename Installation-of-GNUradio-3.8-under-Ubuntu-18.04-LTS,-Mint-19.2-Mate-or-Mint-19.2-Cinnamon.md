@@ -1,0 +1,154 @@
+Contributions from K4KDR, W2RTV and N6RFM
+
+Installation of GNUradio 3.8 and gr-satellites-maint-3.8 under Ubuntu 18.04LTS or Mint 19.  Mint 19 is based on Ubuntu 18.04LTS.  However, some of the dependencies are not automatically installed under Mint 19, and must be added manually.
+
+Note - Mint 19.2 is based on Ubuntu 18.04LTS.  Mint 19.2 Cinnamon desktop installs gnome-terminal which may have to be uninstalled for gr-satellites non-gui flowgraphs to run properly.  Mint 19.2 Mate does not install gnome-terminal by default.
+
+Starting with a fresh install of Mint 19, currently Mint 19.2, or Ubuntu 18.04LTS.
+
+open a terminal window
+
+* `sudo apt update`
+* `sudo apt upgrade`
+* `sudo ldconfig`
+
+* GNUradio 3.8 uses python3, not python 2!  
+* The system must be adjusted to assure that python3 is used for all builds, system wide. 
+
+In the terminal window, check which version of Python is installed> 
+`python --version`
+    Python 2.7.15+  (this indicates the default version of python, which must be changed to Python3)
+
+Here's the magic!
+* `sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1`
+* `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.6 2`
+* `sudo update-alternatives --set python /usr/bin/python3.6`
+
+`python --version`
+    Python 3.6.8
+
+* see below for further information> 
+* https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
+
+* pip is not installed by default
+* we want pip3
+`sudo apt install python3-pip`
+
+`pip3 --version`
+    pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+now install a few more tools
+* `pip3 install --upgrade setuptools`
+* `pip3 install click`
+
+* now install many of the GNUradio3.8 dependencies required under Ubuntu18.04.  This is not the entire list!
+* see https://wiki.gnuradio.org/index.php/UbuntuInstall
+
+* `sudo apt install git cmake g++ libboost-all-dev libgmp-dev swig python3-numpy python3-mako python3-sphinx python3-lxml doxygen libfftw3-dev libcomedi-dev libsdl1.2-dev libgsl-dev libqwt-qt5-dev libqt5opengl5-dev python3-pyqt5 liblog4cpp5-dev libzmq3-dev python3-yaml python3-click python3-click-plugins python3-zmq`
+
+* `sudo ldconfig`
+
+Install additional dependencies which seem not automatically under Mint19 versus Ubuntu 18.04 LTS
+
+`sudo apt install python3-scipy libgsm1-dev libcodec2-dev liborc-0.4-dev libgmp3-dev portaudio19-dev`
+
+* Install GNU radio 3.8 specifically
+* Using git, download GNUradio3.8 from repository.  Caution - zip file download approach will download GNUradio3.9 instead, which is not supported by EA4GPZ at the moment.  Use git instead!
+
+* `git clone -b maint-3.8 --single-branch https://github.com/gnuradio/gnuradio.git `
+* `cd gnuradio/`
+* `mkdir build`
+* `cd build`
+* `cmake ../`
+
+* cmake ../output may report gmp, mpir and/or thrift not found.  This seems not to matter.
+
+* `make -j4`
+* `make test`  <all tests should pass. Note by W2RTV : some tests may fail in 240 region but still works.  If possible, fix missing dependencies>.
+* `sudo make install`
+* `sudo ldconfig`
+
+* verify correct version of GNUradio is installed
+* `gnuradio-companion`
+* **<<< Welcome to GNU Radio Companion 3.8.0.0 >>>
+* close terminal window
+
+enable GNUradio-companion freedesktop
+
+* `cd .. takes you to /home directory`
+* `cd /usr/local/libexec `
+* `cd gnuradio`
+* `sudo ./grc_setup_freedesktop install`
+
+close terminal
+
+* You may prefer more limited logging messages.  
+* You may edit the file /usr/local/etc/gnuradio/conf/gnuradio-runtime.conf as desired, example below.
+
+* [LOG]
+* Levels can be (case insensitive):
+*       DEBUG, INFO, WARN, TRACE, ERROR, ALERT, CRIT, FATAL, EMERG
+*  `log_level = warn`
+*  `debug_level = emer`
+
+* <see https://www.gnuradio.org/doc/doxygen/page_logger.html for more information>
+
+next, specifically install gr-satellites dependencies 
+
+* Phil Karn's KA9Q **libfec**
+* open new terminal window
+
+* `git clone https://github.com/daniestevez/libfec.git`
+* `cd libfec`
+* `./configure`
+*  `make`
+* `make test`
+* `sudo make install`
+* `sudo ldconfig`
+
+install **construct**, at least version 2.9.
+`pip3 install construct`
+
+install **requests**
+`pip3 install requests`
+
+* install **swig**
+* download latest version of swig from http://www.swig.org/download.html
+* extract to home or other target directory
+`* cd swig-4.0.1`
+* `./configure`
+* `make -j4`
+* `sudo make install`
+* `sudo ldconfig`
+* close terminal window
+
+**now install gr-satellites-maint-3.8**
+
+* open new terminal window
+* `git clone -b maint-3.8 --single-branch https://github.com/daniestevez/gr-satellites.git`
+* `cd gr-satellites`
+* `mkdir build`
+* `cd build`
+* `cmake ../`
+* `make -j5`
+* `sudo make install`
+* `sudo ldconfig`
+* `cd ..`
+* `./compile_hierarchical.sh`
+* close terminal window
+
+* open new terminal window
+* `git clone https://github.com/daniestevez/satellite-recordings.git`
+* close terminal  
+* <this directory will be source for 1kuns-pf and gomx3 wav file recordings, among others>
+
+* <download k4kdr 48k wav player here>`git clone https://github.com/daniestevez/satellite-recordings.git`
+* https://www.qsl.net/k/k4kdr//grc/
+
+* <if desired, gr-osmosdr for GNUradio3.8 is here> 
+* https://github.com/igorauad/gr-osmosdr/tree/gr3.8
+
+
+
+
+
+ 
