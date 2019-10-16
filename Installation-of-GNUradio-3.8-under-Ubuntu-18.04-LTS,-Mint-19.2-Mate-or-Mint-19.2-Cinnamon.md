@@ -44,11 +44,14 @@ Python 3.6.8
 
 * pip is not installed by default
 * we want pip3
+
 `sudo apt install python3-pip`
 
 `pip3 --version`
+
     pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
 now install a few more tools
+
 * `pip3 install --upgrade setuptools`
 * `pip3 install click`
 
