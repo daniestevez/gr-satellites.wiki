@@ -141,7 +141,7 @@ install **requests**
 * close terminal  
 * <this directory will be source for 1kuns-pf and gomx3 wav file recordings, among others>
 
-* <download k4kdr 48k wav player here>`git clone https://github.com/daniestevez/satellite-recordings.git`
+* if desired, download k4kdr 48k wav player here `git clone https://github.com/daniestevez/satellite-recordings.git`
 * https://www.qsl.net/k/k4kdr//grc/
 
 * if desired, a version of gr-osmosdr for GNUradio3.8 is here 
