@@ -111,7 +111,7 @@ install **construct**, at least version 2.9.
 install **requests**
 `pip3 install requests`
 
-* install **swig**
+install **swig**
 * download latest version of swig from http://www.swig.org/download.html
 * extract to home or other target directory
 `* cd swig-4.0.1`
