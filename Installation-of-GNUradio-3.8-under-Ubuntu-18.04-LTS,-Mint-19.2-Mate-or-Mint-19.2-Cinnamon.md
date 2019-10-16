@@ -144,7 +144,7 @@ install **requests**
 * <download k4kdr 48k wav player here>`git clone https://github.com/daniestevez/satellite-recordings.git`
 * https://www.qsl.net/k/k4kdr//grc/
 
-* <if desired, gr-osmosdr for GNUradio3.8 is here> 
+* if desired, a version of gr-osmosdr for GNUradio3.8 is here 
 * https://github.com/igorauad/gr-osmosdr/tree/gr3.8
 
 
