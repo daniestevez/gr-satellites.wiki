@@ -39,8 +39,7 @@ Here's the magic!
     
 Python 3.6.8
 
-* see below for further information> 
-* https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
+* For further information https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
 
 * pip is not installed by default
 * we want pip3
