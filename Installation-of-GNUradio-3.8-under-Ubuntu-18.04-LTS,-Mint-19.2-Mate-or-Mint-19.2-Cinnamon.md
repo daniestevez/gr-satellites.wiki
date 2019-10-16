@@ -70,7 +70,7 @@ Install additional dependencies which seem not automatically under Mint19 versus
 * Using git, download GNUradio3.8 from repository.  Caution - zip file download approach will download GNUradio3.9 instead, which is not supported by EA4GPZ at the moment.  Use git instead!
 * Note: We will also be using two switches, - b and --single-branch.  The -b switch pulls down the specific branch we are interested in. The--single-branch switch ensures that future 'git  pull' commands only update the branch we're using. 
 
-* `git clone -b maint-3.8 --single-branch https://github.com/gnuradio/gnuradio.git `
+* `git clone --recursive -b maint-3.8 --single-branch https://github.com/gnuradio/gnuradio.git `
 * `cd gnuradio/`
 * `mkdir build`
 * `cd build`
