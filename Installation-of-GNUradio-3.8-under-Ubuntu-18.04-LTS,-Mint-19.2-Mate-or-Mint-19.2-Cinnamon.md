@@ -36,7 +36,8 @@ Here's the magic!
 * `sudo update-alternatives --set python /usr/bin/python3.6`
 
 `python --version`
-    Python 3.6.8
+    
+Python 3.6.8
 
 * see below for further information> 
 * https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
