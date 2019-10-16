@@ -7,7 +7,9 @@ Note - Mint 19.2 is based on Ubuntu 18.04LTS.  Mint 19.2 Cinnamon desktop instal
 For the installation of GNUradio and gr-satellites - we will be using git to install specific branches, other than the Master branch.
 
 Note: Don't forget that if you're ever helping anyone and want to verify where they stand in a folder cloned from a repository, cd into that folder and type:
+
 `git branch`
+
 ... to display the branch being used in that particular folder.
  
 
