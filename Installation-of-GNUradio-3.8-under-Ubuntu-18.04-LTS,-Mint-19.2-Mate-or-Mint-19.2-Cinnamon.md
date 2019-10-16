@@ -4,6 +4,15 @@ Installation of GNUradio 3.8 and gr-satellites-maint-3.8 under Ubuntu 18.04LTS o
 
 Note - Mint 19.2 is based on Ubuntu 18.04LTS.  Mint 19.2 Cinnamon desktop installs gnome-terminal which may have to be uninstalled for gr-satellites non-gui flowgraphs to run properly.  Mint 19.2 Mate does not install gnome-terminal by default.
 
+For the installation of GNUradio and gr-satellites - we will be using git to install specific branches, other than the Master branch.
+
+Don't forget that if you're ever helping anyone and want to verify where they stand in a folder cloned from a repository, cd into that folder and type:
+
+`git branch`
+
+... to display the branch being used in that particular folder.
+ 
+
 Starting with a fresh install of Mint 19, currently Mint 19.2, or Ubuntu 18.04LTS.
 
 open a terminal window
@@ -53,6 +62,7 @@ Install additional dependencies which seem not automatically under Mint19 versus
 
 * Install GNU radio 3.8 specifically
 * Using git, download GNUradio3.8 from repository.  Caution - zip file download approach will download GNUradio3.9 instead, which is not supported by EA4GPZ at the moment.  Use git instead!
+* We will also be using two switches, - b and --single-branch.  The -b switch pulls down the specific branch we are interested in. The--single-branch switch ensures that future 'git  pull' commands only update the branch we're using. 
 
 * `git clone -b maint-3.8 --single-branch https://github.com/gnuradio/gnuradio.git `
 * `cd gnuradio/`
