@@ -24,9 +24,11 @@ open a terminal window
 * GNUradio 3.8 uses python3, not python 2!  
 * The system must be adjusted to assure that python3 is used for all builds, system wide. 
 
-In the terminal window, check which version of Python is installed> 
+In the terminal window, check which version of Python is installed
+ 
 `python --version`
-    Python 2.7.15+  (this indicates the default version of python, which must be changed to Python3)
+    
+Python 2.7.15+  (this indicates the default version of python, which must be changed to Python3)
 
 Here's the magic!
 * `sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1`
