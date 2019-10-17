@@ -66,6 +66,10 @@ Install additional dependencies which seem not automatically under Mint19 versus
 
 `sudo apt install python3-scipy libgsm1-dev libcodec2-dev liborc-0.4-dev libgmp3-dev portaudio19-dev`
 
+For Kubuntu, BX2ABT reports python3-gi-cairo needs to be installed from the Kubuntu repositories otherwise gnuradio-companion will be disabled.  If gnuradio companion is disabled -
+
+`sudo apt install python3-gi-cairo`
+
 * Install GNU radio 3.8 specifically
 * Using git, download GNUradio3.8 from repository.  Caution - zip file download approach will download GNUradio3.9 instead, which is not supported by EA4GPZ at the moment.  Use git instead!
 * Note: We will also be using three switches, --recursive, - b and --single-branch.  The --recursive switch should make sure you've properly pulled the volk submodule.  The -b switch pulls down the specific branch we are interested in. The--single-branch switch ensures that future 'git  pull' commands only update the branch we're using. 
