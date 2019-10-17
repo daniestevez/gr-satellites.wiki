@@ -128,7 +128,7 @@ install **construct**, at least version 2.9.
 install **requests**
 `pip3 install requests`
 
-check to see if swig is already installed.
+check to see if **swig** is already installed.
 
 `swig -version`
 
