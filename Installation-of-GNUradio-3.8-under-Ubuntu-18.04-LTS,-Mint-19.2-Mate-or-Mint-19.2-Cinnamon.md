@@ -1,6 +1,6 @@
 Contributions from K4KDR, W2RTV, PE0SAT, BX2ABT and N6RFM 15 Oct 2019
 
-Installation of GNUradio 3.8 and gr-satellites-maint-3.8 under Ubuntu 18.04LTS or Mint 19.  Mint 19 is based on Ubuntu 18.04LTS.  However, some of the dependencies are not automatically installed under Mint 19, and must be added manually.
+Installation of GNUradio 3.8 and gr-satellites-maint-3.8 under Ubuntu 18.04LTS or Mint 19.  Mint 19 is based on Ubuntu 18.04LTS.  However, some of the dependencies are not automatically installed under Mint 19, and must be added manually.  Also see note regarding (K)Ubuntu 19.04.
 
 Note - Mint 19.2 is based on Ubuntu 18.04LTS.  Mint 19.2 Cinnamon desktop installs gnome-terminal which may have to be uninstalled for gr-satellites non-gui flowgraphs to run properly.  Mint 19.2 Mate does not install gnome-terminal by default.
 
@@ -38,6 +38,8 @@ Here's the magic!
 `python --version`
     
 Python 3.6.8
+
+NOTE: On (K)Ubuntu 19.04 the python version is 3.7, not 3.6, so when switching from 2.7 change the version number above to 3.7.
 
 * For further information https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
 
