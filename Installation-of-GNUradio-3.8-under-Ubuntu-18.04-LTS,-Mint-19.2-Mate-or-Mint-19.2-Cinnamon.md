@@ -66,7 +66,7 @@ Install additional dependencies which seem not automatically under Mint19 versus
 
 `sudo apt install python3-scipy libgsm1-dev libcodec2-dev liborc-0.4-dev libgmp3-dev portaudio19-dev`
 
-For Kubuntu, BX2ABT reports python3-gi-cairo needs to be installed from the Kubuntu repositories otherwise gnuradio-companion will be disabled.  If gnuradio companion is disabled -
+For Kubuntu, BX2ABT reports python3-gi-cairo needs to be installed from the Kubuntu repositories otherwise gnuradio-companion will be disabled.  If not already installed -
 
 `sudo apt install python3-gi-cairo`
 
