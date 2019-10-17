@@ -108,7 +108,7 @@ close terminal
 
 * <see https://www.gnuradio.org/doc/doxygen/page_logger.html for more information>
 
-next, specifically install gr-satellites dependencies 
+next, specifically install gr-satellites dependencies, if not already installed on your system.  
 
 * Phil Karn's KA9Q **libfec**
 * open new terminal window
@@ -121,20 +121,23 @@ next, specifically install gr-satellites dependencies
 * `sudo make install`
 * `sudo ldconfig`
 
+
 install **construct**, at least version 2.9.
 `pip3 install construct`
 
 install **requests**
 `pip3 install requests`
 
-install **swig**
-* download latest version of swig from http://www.swig.org/download.html
-* extract to home or other target directory
-`* cd swig-4.0.1`
-* `./configure`
-* `make -j4`
-* `sudo make install`
-* `sudo ldconfig`
+check to see if swig is already installed.
+
+`swig -version`
+
+should return SWIG Version 3.0.12
+
+If SWIG is not already installed, then
+
+`sudo apt install swig3.0`
+
 * close terminal window
 
 **now install gr-satellites-maint-3.8**
