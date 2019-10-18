@@ -169,17 +169,15 @@ Such testing can be accomplished using the wav_48kHz.grc as a frontend to the co
 * open new terminal window
 * `git clone https://github.com/daniestevez/gr-frontends.git`
 * close terminal  
-* Alternatively, the k4kdr 48k wav player is here, https://www.qsl.net/k/k4kdr//grc/
+
+Alternatively, a link toa 48k wav player from K4KDR is here, https://www.qsl.net/k/k4kdr//grc/
 
 The collection of satellite recordings may be obtained here https://github.com/daniestevez/satellite-recordings
 * open new terminal window
 * `git clone https://github.com/daniestevez/satellite-recordings.git`
 * close terminal  
-* <this directory will be source for 1kuns-pf and gomx3 wav file recordings, among others>
 
-* if desired, download k4kdr 48k wav player is here 
-* https://www.qsl.net/k/k4kdr//grc/
-
+When trying different decoder, remember to select the apprpriate WAV file from within the wav file source block.
 
 
 
