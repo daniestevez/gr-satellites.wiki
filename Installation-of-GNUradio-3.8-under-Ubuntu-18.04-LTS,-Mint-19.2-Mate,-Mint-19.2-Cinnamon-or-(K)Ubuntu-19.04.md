@@ -177,7 +177,7 @@ The collection of satellite recordings may be obtained here https://github.com/d
 * `git clone https://github.com/daniestevez/satellite-recordings.git`
 * close terminal  
 
-When trying different decoder, remember to select the appropriate WAV file on gr-satellite-recordings from within the wav file source block.
+When trying different decoder, remember to select the appropriate WAV file in gr-satellite-recordings from within the wav file source block.
 
 
 
