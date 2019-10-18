@@ -114,6 +114,9 @@ close terminal
 
 * <see https://www.gnuradio.org/doc/doxygen/page_logger.html for more information>
 
+* If desired, a version of gr-osmosdr for GNUradio3.8 is here 
+* https://github.com/igorauad/gr-osmosdr/tree/gr3.8
+
 next, specifically install gr-satellites dependencies, if not already installed on your system.  
 
 * Phil Karn's KA9Q **libfec**
@@ -126,7 +129,6 @@ next, specifically install gr-satellites dependencies, if not already installed 
 * `make test`
 * `sudo make install`
 * `sudo ldconfig`
-
 
 install **construct**, at least version 2.9.
 `pip3 install construct`
@@ -161,17 +163,25 @@ If SWIG is not already installed, then
 * `./compile_hierarchical.sh`
 * close terminal window
 
+Testing the decoders may be accomplished by using streamers provided in https://github.com/daniestevez/gr-frontends.  This repo contains satellite recordings in 48kHz format to test downstream decoders.
+
+Such testing can be accomplished using the wav_48kHz.grc as a frontend to the companion decoder.
+* open new terminal window
+* `git clone https://github.com/daniestevez/gr-frontends.git`
+* close terminal  
+* Alternatively, the k4kdr 48k wav player is here, https://www.qsl.net/k/k4kdr//grc/
+
+The collection of satellite recordings may be obtained here https://github.com/daniestevez/satellite-recordings
 * open new terminal window
 * `git clone https://github.com/daniestevez/satellite-recordings.git`
 * close terminal  
 * <this directory will be source for 1kuns-pf and gomx3 wav file recordings, among others>
 
-* if desired, download k4kdr 48k wav player here 
-* `git clone https://github.com/daniestevez/satellite-recordings.git`
+* if desired, download k4kdr 48k wav player is here 
 * https://www.qsl.net/k/k4kdr//grc/
 
-* if desired, a version of gr-osmosdr for GNUradio3.8 is here 
-* https://github.com/igorauad/gr-osmosdr/tree/gr3.8
+
+
 
 
 
