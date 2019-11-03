@@ -1,4 +1,4 @@
-Contributions from K4KDR, W2RTV, PE0SAT, BX2ABT and N6RFM 18 Oct 2019
+Contributions from K4KDR, W2RTV, PE0SAT, BX2ABT and N6RFM 2 Nov 2019
 
 Installation of GNUradio 3.8 and gr-satellites-maint-3.8 under Ubuntu 18.04LTS or Mint 19.  Mint 19 is based on Ubuntu 18.04LTS.  However, some of the dependencies are not automatically installed under Mint 19, and must be added manually.  Also see note regarding (K)Ubuntu 19.04.
 
