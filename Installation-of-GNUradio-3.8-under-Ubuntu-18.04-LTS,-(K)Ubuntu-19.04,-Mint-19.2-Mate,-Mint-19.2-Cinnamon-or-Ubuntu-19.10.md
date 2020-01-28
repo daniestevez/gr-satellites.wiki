@@ -131,7 +131,7 @@ next, specifically install gr-satellites dependencies, if not already installed 
 * `sudo ldconfig`
 
 install **construct**, at least version 2.9.
-`pip3 install construct`
+`pip3 install construct==2.9.45`
 
 install **requests**
 `pip3 install requests`
