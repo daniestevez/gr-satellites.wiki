@@ -1,6 +1,6 @@
 **WARNING:** Note that these instructions refer to the older version v2 of gr-satellites. The installation instructions for the current version v3 can be found in the [user documentation](https://gr-satellites.readthedocs.io/).
 
-Contributions from K4KDR, W2RTV, PE0SAT, BX2ABT and N6RFM 2 Nov 2019
+Contributions from K4KDR, W2RTV, PE0SAT, BX2ABT, XE3ADC and N6RFM 26Sept20
 
 Installation of GNUradio 3.8 and gr-satellites-maint-3.8 under Ubuntu 18.04LTS or Mint 19.  Mint 19 is based on Ubuntu 18.04LTS.  However, some of the dependencies are not automatically installed under Mint 19, and must be added manually.  Also see note regarding (K)Ubuntu 19.04.
 
@@ -95,6 +95,11 @@ For Kubuntu, BX2ABT reports python3-gi-cairo needs to be installed from the Kubu
 * `gnuradio-companion`
 * **<<< Welcome to GNU Radio Companion 3.8.0.0 >>>
 * close terminal window
+
+Python path errors may have to be resolved by adding the following lines on ~/.profile file (TKS XE3ADC)  
+
+export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python3/dist-packages
+export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
 
 enable GNUradio-companion freedesktop
 
