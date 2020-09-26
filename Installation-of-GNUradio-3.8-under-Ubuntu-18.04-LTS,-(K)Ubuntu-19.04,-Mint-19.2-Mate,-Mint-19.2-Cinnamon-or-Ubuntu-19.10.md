@@ -1,3 +1,5 @@
+**WARNING:** Note that these instructions refer to the older version v2 of gr-satellites. The installation instructions for the current version v3 can be found in the [user documentation](https://gr-satellites.readthedocs.io/).
+
 Contributions from K4KDR, W2RTV, PE0SAT, BX2ABT and N6RFM 2 Nov 2019
 
 Installation of GNUradio 3.8 and gr-satellites-maint-3.8 under Ubuntu 18.04LTS or Mint 19.  Mint 19 is based on Ubuntu 18.04LTS.  However, some of the dependencies are not automatically installed under Mint 19, and must be added manually.  Also see note regarding (K)Ubuntu 19.04.
