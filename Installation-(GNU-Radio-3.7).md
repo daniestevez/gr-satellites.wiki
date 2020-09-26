@@ -1,3 +1,5 @@
+**WARNING:** Note that these instructions refer to the older version v1 of gr-satellites. The installation instructions for the current version v3 can be found in the [user documentation](https://gr-satellites.readthedocs.io/).
+
 # Generic instructions
 
 Install the following through your distribution's package manager:
